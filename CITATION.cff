@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "pmpl-ael-regimes: analysis code for the objective identification of aerosol vertical-structure regimes from PMPL observations at Syowa Station"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/kazues/pmpl-ael-regimes"
+keywords:
+  - Antarctica
+  - Syowa Station
+  - polarization micro-pulse lidar
+  - aerosol
+  - image clustering
+  - ERA5
+authors:
+  - family-names: Suzuki
+    given-names: Kazue
+    affiliation: "Graduate School of Meiji University"
+    orcid: "https://orcid.org/0000-0002-9128-5229"
+  - family-names: Nakamura
+    given-names: Kazuyuki
+    affiliation: "School of Interdisciplinary Mathematical Sciences, Meiji University"
+  - family-names: Yabuki
+    given-names: Masanori
+    affiliation: "Research Institute for Sustainable Humanosphere, Kyoto University"
+preferred-citation:
+  type: article
+  title: "Objective Identification of Aerosol Vertical-Structure Regimes from Long-Term Polarization Micro-Pulse Lidar Observations Over Coastal Antarctica"
+  authors:
+    - family-names: Suzuki
+      given-names: Kazue
+      orcid: "https://orcid.org/0000-0002-9128-5229"
+    - family-names: Nakamura
+      given-names: Kazuyuki
+    - family-names: Yabuki
+      given-names: Masanori
+  journal: "SOLA"
+  year: 2026
+  doi: "10.1007/s44393-026-00056-6"

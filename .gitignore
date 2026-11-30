@@ -1,0 +1,24 @@
+# local configuration (paths)
+config.sh
+.env
+.env.*
+
+# data and results are not part of this repository
+outputs/
+data/
+*.nc
+*.grib
+*.gif
+*.png
+*.jpg
+*.pdf
+*.pptx
+*.docx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
